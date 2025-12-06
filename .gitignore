@@ -1,0 +1,36 @@
+# macOS
+.DS_Store
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+*.log
+.env
+.env.*
+coverage/
+
+# Python / Backend
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.tox/
+.coverage*
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+backend/.venv/
+
+# IDE/editor folders
+.vscode/
+.idea/
+
+# Misc
+.cache/
+.git-credentials
